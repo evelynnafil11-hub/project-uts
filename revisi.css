@@ -1,0 +1,160 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px  100px;
+    background-color: #ffffff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+p {
+    line-height: 30px;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px; 
+    padding: 30px  100px;
+}
+
+header h1 {
+    font-size: 64px;
+}
+
+header p {
+    margin : 30px  0px;
+
+}
+
+.btn-primary {
+    padding : 12px  13px;
+    border-radius: 8px;
+    background-color: #B00000;
+    color :white;
+    transition: 0.3s;
+
+}
+
+.btn-primary:hover {
+    background: #ffffff;
+    color: #B00000;
+    border: 1px solid #B00000;
+}
+
+section {
+    margin: 80px 70px;
+}
+
+.why-us .why-top {
+    display : flex;
+    gap : 90px;
+
+}
+
+.why-us .why-top .desc {
+    width : 70%;
+}
+
+.why-us  .why-top .images img {
+    width: 150px;
+}
+
+.why-us .why-top .desc h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.why-us .why-top .images {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px  80px;
+}
+
+.why-us .why-top .images img{
+    width : 150px;
+
+}
+
+.why-us .why-down {
+    display : flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.why-us .why-down .card{
+    text-align: center ;
+
+}
+
+.why-us .why-down .card h3{
+    font-size: 20px;
+    margin: 12px  0px;
+
+}
+.why-us .why-top {
+    display : flex;
+    gap : 90px;
+
+}
+
+.why-us .why-top .desc {
+    width : 70%;
+}
+
+.why-us  .why-top .images img {
+    width: 150px;
+}
+
+.why-us .why-top .desc h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.why-us .why-top .images {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px  80px;
+}
+
+.why-us .why-top .images img{
+    width : 150px;
+
+}
+
+
+
+
+
+
+
+

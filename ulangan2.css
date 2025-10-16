@@ -1,0 +1,128 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px  100px;
+    background-color: #ffffff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px; 
+    padding: 130px  100px;
+}
+
+header h1 {
+    font-size: 64px;
+}
+
+header p {
+    margin : 30px  0px;
+
+}
+
+.btn-primary {
+    padding : 12px  13px;
+    border-radius: 8px;
+    background-color: #B00000;
+    color :white
+}
+
+.products {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 120px; 
+    padding: 50px  100px;
+}
+header h2 {
+    font-size: 64px;
+}
+
+header p {
+    margin : 30px  0px;
+
+}
+
+.hosting .container {
+    display: flex;
+    justify-content: space-between;
+    padding :50px 100px;
+    gap: 150px;      
+}
+.hosting .text {
+    flex: 0.5;
+}
+.hosting .text h1 {
+    font-size: 32px;
+    margin:20px 0;
+}
+.hosting .text p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+.hosting .logos {
+    flex:0.5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+.content .main-content {
+    display:flex;
+    justify-content: space-between;
+    padding:50px 150px;
+    gap:150px;
+}
+.content .text {
+    flex:0.5;
+}
+.content .text h1 {
+    font-size: 32px;
+    margin:20px 0;
+}
+.content .text p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+.content .images {
+    flex:0.5;
+    display: flex;
+    flex-wrap: wrap;
+    gap:60px;
+    
+}
+
+
+
+
+

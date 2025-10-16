@@ -1,0 +1,47 @@
+#style dasar navbar
+body {
+    margin = 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  display: flex;                        #Biar logo dan menu sejajar 
+  justify-content: space-between;       #Jarak antar logo dan link 
+  align-items: center;                  #Vertikal tengah */
+  background-color: #333;               #Warna latar */
+  padding: 10px 20px;
+}
+
+.logo {
+    color: tomato;
+    font-size: large;
+    font-weight:bold ;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;                 #Biar link sejajar 
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: ;20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;    
+}
+
+.nav-links a {
+  text-decoration: none;           #Hilangkan garis bawah 
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4CAF50;                #Warna saat hover 
+}
+

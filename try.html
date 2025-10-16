@@ -1,0 +1,98 @@
+<!DOCTYPE HTML>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website - Wireframe Mentah</title>
+  <link rel="stylesheet" href="try.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Logo</div>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="#Home">Home</a>
+        <a href="#Product">Product</a>
+        <a href="#Kontact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Heading utama</h1>
+        <p class="sub">Subheading singkat yang menerangkan produk / layanan.</p>
+        <a class="btn" href="#product">Lihat Produk</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Gambar hero (placeholder)">
+        <img src="kincir angin.webp" class="gambar">
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="product" class="products">
+    <div class="container">
+      <h2 class="section-title">Product</h2>
+      <div class="product-grid">
+        <article class="card">
+          <div class="card-img" role="img" aria-label="Gambar produk 1">
+            <img src="kincir angin.webp" class="kincir">
+          </div>
+          <h3>Produk 1</h3>
+          <p>Deskripsi singkat produk 1.</p>
+          <a class="card-btn" href="#">Detail</a>
+        </article>
+
+        <article class="card">
+          <div class="card-img" role="img" aria-label="Gambar produk 2"></div>
+          <h3>Produk 2</h3>
+          <p>Deskripsi singkat produk 2.</p>
+          <a class="card-btn" href="#">Detail</a>
+        </article>
+
+        <article class="card">
+          <div class="card-img" role="img" aria-label="Gambar produk 3"></div>
+          <h3>Produk 3</h3>
+          <p>Deskripsi singkat produk 3.</p>
+          <a class="card-btn" href="#">Detail</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <div class="contact-left">
+        <div class="contact-img" role="img" aria-label="Gambar kontak (placeholder)"></div>
+      </div>
+
+      <div class="contact-right">
+        <h2>Contact</h2>
+        <p>Hubungi kami melalui:</p>
+        <ul class="contact-list">
+          <li><span class="icon">📞</span> <strong>Telepon:</strong> 0812-XXXX-XXXX</li>
+          <li><span class="icon">✉️</span> <strong>Email:</strong> info@example.com</li>
+          <li><span class="icon">📍</span> <strong>Alamat:</strong> Jalan Contoh No.1</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nama Perusahaan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Isi tahun otomatis
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
